@@ -14,8 +14,11 @@ is needed.
 It works on my FTdx101MP, and on an FTDX10 with the same board, wiring and
 firmware. FTDX10 support is the work of [Eugene YO9VA](https://github.com/Eugen68) ([#80](https://github.com/mm5agm/Yaesu_ACC_Spectrum/pull/80)). The FTDX10 has one receiver and keeps its tuning in other bytes of the
 frame; the library and the viewer tell the two apart on their own (see
-[The FTDX10](docs/protocol.md#the-ftdx10)). The FTDX101D is expected to send the
-same as the MP. If you have one, I'd like to hear how it goes. The FT-710 doesn't need it: it
+[The FTDX10](docs/protocol.md#the-ftdx10)). It also works on
+an FTDX101D: another builder has a port of this code running on a Raspberry Pi
+Pico, with the same connections to the radio and nothing changed for the D. This
+ESP32 board itself hasn't been tried on a D yet; if you try it, I'd like to hear
+how it goes. The FT-710 doesn't need it: it
 already sends its scope over USB.
 
 Only Yaesu's own radio firmware is supported. Modified firmware, such as
