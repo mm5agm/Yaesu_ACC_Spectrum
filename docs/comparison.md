@@ -428,7 +428,7 @@ develop, and will be in the next release after v2.5.5-pre4.
 | | ACC scope | RSP1 | RSP1B |
 |---|---|---|---|
 | **What it needs** | The ESP32-S3 board on the ACC socket. One board gives Main and Sub | An IF output from the radio, the SDR, SDRplay's API service | The same |
-| **Radios** | FTdx101MP and FTDX10; an FTDX101D works with a Raspberry Pi Pico port of this code | Any radio with an IF output | Any radio with an IF output |
+| **Radios** | FTdx101MP and FTDX10; an FTDX101D works with the same connections and a Raspberry Pi Pico running its own code | Any radio with an IF output | Any radio with an IF output |
 | **Level data** | One byte a point: 256 steps, about 0.42 dB each | 12-bit ADC, levels in dB from an FFT | 14-bit ADC, levels in dB from an FFT |
 | **Absolute level** | Not calibrated. Moves with the radio's scope LEVEL | Not calibrated. Fixed gain, backed off only while the ADC is overloaded | The same |
 | **Spans** | The radio's ten: 1, 2, 5, 10, 20, 50, 100, 200, 500 kHz and 1 MHz | 1 kHz to 2 MHz in YWC, including 15, 30 and 40 kHz | The same |
